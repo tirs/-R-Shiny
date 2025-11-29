@@ -1,6 +1,6 @@
 # Quantum Analytics
 
-**Advanced Business Intelligence Dashboard built with R Shiny**
+Advanced Business Intelligence Dashboard built with R Shiny
 
 A production-ready R Shiny application showcasing modern web development practices, advanced data visualization, and professional UI/UX design patterns.
 
@@ -8,7 +8,7 @@ A production-ready R Shiny application showcasing modern web development practic
 
 ## Live Demo
 
-**[View Live Application](https://syncro.shinyapps.io/QuantumAnalytics/)**
+[View Live Application](https://syncro.shinyapps.io/QuantumAnalytics/)
 
 Experience the full dashboard with interactive charts, real-time filtering, forecasting, and report generation.
 
@@ -17,19 +17,19 @@ Experience the full dashboard with interactive charts, real-time filtering, fore
 ## Features
 
 ### Core Functionality
-- **Executive Dashboard** - Real-time KPIs, revenue trends, and performance metrics
-- **Deep Analytics** - Multi-dimensional data exploration with interactive filters
-- **Forecasting Engine** - Time series forecasting with multiple algorithms
-- **Report Generator** - Automated report creation with export capabilities
+- Executive Dashboard - Real-time KPIs, revenue trends, and performance metrics
+- Deep Analytics - Multi-dimensional data exploration with interactive filters
+- Forecasting Engine - Time series forecasting with multiple algorithms
+- Report Generator - Automated report creation with export capabilities
 
 ### Technical Highlights
-- **Bootstrap 5 Integration** via `bslib` package
-- **Glass Morphism UI** - Modern, translucent design with dark theme
-- **Modular Architecture** - Clean separation of concerns with Shiny modules
-- **High-Performance Data Processing** using `data.table`
-- **Interactive Visualizations** with `plotly`, `ggplot2`, and `ggiraph`
-- **Responsive Design** - Mobile-friendly layouts
-- **Custom Theming** - SCSS-based styling system
+- Bootstrap 5 Integration via `bslib` package
+- Glass Morphism UI - Modern, translucent design with dark theme
+- Modular Architecture - Clean separation of concerns with Shiny modules
+- High-Performance Data Processing using `data.table`
+- Interactive Visualizations with `plotly`, `ggplot2`, and `ggiraph`
+- Responsive Design - Mobile-friendly layouts
+- Custom Theming - SCSS-based styling system
 
 ---
 

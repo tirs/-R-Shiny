@@ -1,31 +1,39 @@
 # Quantum Analytics
 
-Advanced Business Intelligence Dashboard built with R Shiny
+**Advanced Business Intelligence Dashboard built with R Shiny**
 
 A production-ready R Shiny application showcasing modern web development practices, advanced data visualization, and professional UI/UX design patterns.
 
 ---
 
-Features
+## Live Demo
 
-#Core Functionality
-- Executive Dashboard - Real-time KPIs, revenue trends, and performance metrics
-- Deep Analytics - Multi-dimensional data exploration with interactive filters
-- Forecasting Engine - Time series forecasting with multiple algorithms
-- Report Generator - Automated report creation with export capabilities
+**[View Live Application](https://syncro.shinyapps.io/QuantumAnalytics/)**
 
-#Technical Highlights
-- Bootstrap 5 Integration via `bslib` package
-- Glass Morphism UI - Modern, translucent design with dark theme
-- Modular Architecture - Clean separation of concerns with Shiny modules
-- High-Performance Data Processing using `data.table`
-- Interactive Visualizations with `plotly`, `ggplot2`, and `ggiraph`
-- Responsive Design - Mobile-friendly layouts
-- Custom Theming - SCSS-based styling system
+Experience the full dashboard with interactive charts, real-time filtering, forecasting, and report generation.
 
 ---
 
-Technology Stack
+## Features
+
+### Core Functionality
+- **Executive Dashboard** - Real-time KPIs, revenue trends, and performance metrics
+- **Deep Analytics** - Multi-dimensional data exploration with interactive filters
+- **Forecasting Engine** - Time series forecasting with multiple algorithms
+- **Report Generator** - Automated report creation with export capabilities
+
+### Technical Highlights
+- **Bootstrap 5 Integration** via `bslib` package
+- **Glass Morphism UI** - Modern, translucent design with dark theme
+- **Modular Architecture** - Clean separation of concerns with Shiny modules
+- **High-Performance Data Processing** using `data.table`
+- **Interactive Visualizations** with `plotly`, `ggplot2`, and `ggiraph`
+- **Responsive Design** - Mobile-friendly layouts
+- **Custom Theming** - SCSS-based styling system
+
+---
+
+## Technology Stack
 
 | Category | Technologies |
 |----------|-------------|
@@ -39,7 +47,7 @@ Technology Stack
 
 ---
 
-Project Structure
+## Project Structure
 
 ```
 QuantumAnalytics/
